@@ -1,0 +1,98 @@
+* {
+margin: auto;
+}
+
+
+.header {
+background: linear-gradient(135deg, #2563eb, #1e40af);
+color: #fff;
+padding: 60px 0;
+text-align: center;
+}
+
+
+.header h1 {
+font-size: 2.8rem;
+margin-bottom: 10px;
+}
+
+
+.header p {
+font-size: 1.1rem;
+opacity: 0.9;
+}
+
+
+.section {
+padding: 50px 0;
+}
+
+
+.section h2 {
+font-size: 2rem;
+margin-bottom: 20px;
+color: #1e40af;
+}
+
+
+.section p {
+font-size: 1rem;
+max-width: 800px;
+}
+
+
+.light {
+background-color: #ffffff;
+}
+
+
+.skills-list,
+.interest-list {
+list-style: none;
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+}
+
+
+.skills-list li,
+.interest-list li {
+background-color: #e0e7ff;
+color: #1e3a8a;
+padding: 10px 18px;
+border-radius: 25px;
+font-size: 0.95rem;
+font-weight: 500;
+}
+
+
+.contact-info p {
+margin-bottom: 10px;
+font-size: 1rem;
+}
+
+
+.footer {
+background-color: #1e40af;
+color: #fff;
+text-align: center;
+padding: 15px 0;
+margin-top: 20px;
+}
+
+
+.footer p {
+font-size: 0.9rem;
+}
+
+
+@media (max-width: 600px) {
+.header h1 {
+font-size: 2.2rem;
+}
+
+
+.section h2 {
+font-size: 1.6rem;
+}
+}
